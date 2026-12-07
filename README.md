@@ -48,6 +48,7 @@
 | [0055-jump-game](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0070-climbing-stairs) |
 | [0132-palindrome-partitioning-ii](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0132-palindrome-partitioning-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Memoization
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [0402-remove-k-digits](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0402-remove-k-digits) |
 | [0890-find-and-replace-pattern](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0890-find-and-replace-pattern) |
 | [1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Simulation
 |  |
 | ------- |
@@ -106,6 +108,7 @@
 | [0055-jump-game](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/0402-remove-k-digits) |
 | [1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratyushh2/LeetCodeUpdates/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Database
 |  |
 | ------- |
